@@ -21,11 +21,12 @@ graph TD
     dir_12 --> file_13(r00b project.lua)
     Root --> dir_14[TSB]
     dir_14 --> file_15(27ms.lua)
-    Root --> dir_16[raymakkStuff]
-    dir_16 --> file_17(loader.lua)
-    dir_16 --> file_18(raymakkRR.lua)
-    dir_16 --> file_19(raymakkTSB.lua)
-    dir_16 --> file_20(raymakkjjs.lua)
-    Root --> file_21(HookStealer.lua)
+    dir_14 --> file_16(CesyncV2.lua)
+    Root --> dir_17[raymakkStuff]
+    dir_17 --> file_18(loader.lua)
+    dir_17 --> file_19(raymakkRR.lua)
+    dir_17 --> file_20(raymakkTSB.lua)
+    dir_17 --> file_21(raymakkjjs.lua)
+    Root --> file_22(HookStealer.lua)
 ```
 <!-- GRAPH:END -->
